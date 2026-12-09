@@ -42,7 +42,7 @@ In multiplayer, every player needs the same zip. The game does not download it f
 
 ## Guides
 
-- [User's Guide](https://kijbev-modding.com/docs/torque-and-terrain-users-guide.pdf): keys, panels, settings, and how Torque & Terrain changes driving and fieldwork.
+- [User's Guide](https://kijbev-modding.com/docs/torque-and-terrain-users-guide.pdf), also in [Deutsch](https://kijbev-modding.com/docs/torque-and-terrain-users-guide-de.pdf) and [Français](https://kijbev-modding.com/docs/torque-and-terrain-users-guide-fr.pdf): keys, panels, settings, and how Torque & Terrain changes driving and fieldwork.
 - [Under the Hood](https://kijbev-modding.com/docs/torque-and-terrain-under-the-hood.pdf): the physics and published data behind it.
 - [Mod page](https://kijbev-modding.com/mods/torque-and-terrain) on kijbev-modding.com.
 
