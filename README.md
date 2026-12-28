@@ -20,19 +20,24 @@ In multiplayer, every player needs the same zip. The game does not download it f
 - Each type of ground gets wet in rain and dries out over days.
 - Soil freezes in a cold spell.
 - Wheels compact the soil.
+- Right Ctrl + C shows soil compaction on the minimap.
+- Crops yield less where the soil is compacted.
 - Handbrake, all-wheel drive and differential locks on their own keys.
-- A machine left without the handbrake can roll on a slope. With the engine off, the steering still turns, slowly.
+- Without the handbrake, a machine can roll on a slope: a CVT or hydrostatic machine once its engine is off, a machine with gears in neutral. With the engine off, the steering still turns, slowly.
 - Field/Road drive mode on hydrostatic work machines (Work/Travel on loaders).
 - Field and road tire pressure on machines with PTG or VarioGrip and on self-propelled slurry applicators.
+- Twin tires on tractors and self-propelled farm machines run at a lower pressure than single tires.
 - Hydraulics need a running engine and move only when you command them.
 - The three-point linkage can rest at hitch height.
-- While you drive, a trailer brakes only when you press the brake or put the handbrake on.
+- Most tools lowered on the three-point linkage keep their working height above the ground when the tractor sinks in.
+- Hitched trailers brake when you brake or set the handbrake. Off the throttle, a CVT tractor brakes its trailers just enough that they slow with it.
 - Eject an unfinished bale from a baler.
-- Diesel and DEF use follow the engine load. The game's fuel usage setting no longer changes diesel use.
-- In-cab panel for drivetrain, wheel slip, weight, ground, tire pressure, PTO load and fuel use per hour, per hectare or per ton.
+- Diesel and DEF use follow the engine load. On diesel machines, the base game's Fuel Usage setting has no effect.
+- A machine with a diesel engine wears faster while its PTO readout is red.
+- Vehicle Info Panel for drivetrain, wheel slip, weight, ground, tire pressure, PTO load and fuel use per hour, per hectare or per ton.
 - Load readout on telehandlers, front loaders and forklifts.
 - Panels can be moved in the cab.
-- AgriWeather panel with forecast, soil moisture and a rating for each field job.
+- AgriWeather Panel with forecast, soil moisture and a rating for each field job.
 - Rain, wind, mud and footsteps follow the weather and the ground.
 - Settings for panels, messages, warnings and rain density in the game's settings menu.
 - AI helpers drive with base-game physics unless Torque & Terrain is turned on for them in the settings (by the host in multiplayer).
