@@ -19,8 +19,8 @@ In multiplayer, every player needs the same zip. The game does not download it f
 - Implements load the engine according to the soil and crop they work.
 - Each type of ground gets wet in rain and dries out over days.
 - Soil freezes in a cold spell.
-- Wheels compact the soil.
-- Right Ctrl + C shows soil compaction on the minimap.
+- Wheels compact moist field soil, and the compaction is saved with your savegame.
+- The compaction map (Right Ctrl + C) shows soil compaction on the minimap.
 - Crops yield less where the soil is compacted.
 - Handbrake, all-wheel drive and differential locks on their own keys.
 - Without the handbrake, a machine can roll on a slope: a CVT or hydrostatic machine once its engine is off, a machine with gears in neutral. With the engine off, the steering still turns, slowly.
