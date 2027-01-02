@@ -41,7 +41,7 @@ In multiplayer, every player needs the same zip. The game does not download it f
 - Rain, wind, mud and footsteps follow the weather and the ground.
 - Settings for panels, messages, warnings and rain density in the game's settings menu.
 - AI helpers drive with base-game physics unless Torque & Terrain is turned on for them in the settings (by the host in multiplayer).
-- Shows a message at load when another active mod changes some of the same areas of the game.
+- Shows a message at load when another active mod changes some of the same areas of the game, so you can decide whether to keep both active.
 - Right Ctrl + F12 opens the Kijbev help panel with the keys of every active Kijbev mod.
 - Multiplayer supported.
 
